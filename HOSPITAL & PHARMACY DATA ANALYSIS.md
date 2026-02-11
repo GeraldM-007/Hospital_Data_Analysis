@@ -11,7 +11,7 @@ Use power BI to clean, model, analyze and visualize the data to support decision
 ### Data cleaning
 Verified the data as clean as the tables do not contain blanks, errors or repetition and the text, date and numbers fields are all standardized.
 
-![[Pasted image 20260208151948.png]](attachments/Pasted image 20260208151948.png)
+![[Pasted image 20260208151948.png]](attachments/[Pasted image 20260208151948.png])
 
 ![[Pasted image 20260208152006.png]](attachments/Pasted image 20260208152006.png)
 
