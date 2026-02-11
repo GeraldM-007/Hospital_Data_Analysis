@@ -45,6 +45,7 @@ Using a pie chart displaying a sum of total cost by department, we can be able t
 ### 4. Are there age groups that consume more medication that others?
 
 To get age groups, first we create a new column in the patients table, categorizing the patients to their age groups using their recorded age.
+
 ![[Pasted image 20260208213131.png]]
 Obtained WHOs age group classification guide. 
 
@@ -62,4 +63,3 @@ Using a clustered column chart of Diagnosis against length of stay days, we are 
 
 ![[Pasted image 20260211072555.png]]
 This dashboard is interactive, allowing users to filter visuals by County, Diagnosis or Time in months. It provides users with KPIs, shows the performance of different drug categories, shows the comparison of different departments in terms of the total visits they get and also the diseases trends over time in months.
-
